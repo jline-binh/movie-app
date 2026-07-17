@@ -1,0 +1,23 @@
+{
+  "id": "f06d5c6a",
+  "phase": "steer",
+  "pageUrl": "http://127.0.0.1:5173/",
+  "sourceFile": null,
+  "previewFile": null,
+  "previewMode": null,
+  "expectedVariants": 0,
+  "arrivedVariants": 0,
+  "visibleVariant": null,
+  "paramValues": {},
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 3,
+  "activeOwner": "56e5272d",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [],
+  "updatedAt": "2026-07-16T11:15:25.644Z",
+  "message": "Steer không gửi kèm phần tử cụ thể. Hãy dùng picker chọn đúng item rồi nhấn Go; mình sẽ kiểm tra chính xác rule chiều cao."
+}

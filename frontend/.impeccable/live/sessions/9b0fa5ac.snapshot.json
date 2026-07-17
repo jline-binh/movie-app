@@ -1,0 +1,51 @@
+{
+  "id": "9b0fa5ac",
+  "phase": "discarded",
+  "pageUrl": "/",
+  "sourceFile": "src/components/MovieDiscovery.jsx",
+  "previewFile": null,
+  "previewMode": null,
+  "expectedVariants": 3,
+  "arrivedVariants": 3,
+  "visibleVariant": 2,
+  "paramValues": {
+    "frame": 270,
+    "density": 1
+  },
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 10,
+  "activeOwner": "6ef5f662",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [
+    {
+      "type": "screenshot",
+      "path": "D:\\learn\\movie-site\\.impeccable\\live\\annotations\\session-FFmqkR\\9b0fa5ac.png"
+    }
+  ],
+  "diagnostics": [
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 1
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 2
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 3
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 1
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 2
+    }
+  ],
+  "updatedAt": "2026-07-16T11:19:09.693Z"
+}

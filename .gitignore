@@ -1,0 +1,29 @@
+# Dependencies
+**/node_modules/
+
+# Builds and caches
+dist/
+.build-check/
+.vite/
+coverage/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+
+# Cinecue local runtime data
+backend/data/
+backend/storage/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
